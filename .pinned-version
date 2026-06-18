@@ -1,0 +1,4 @@
+version: 3.0.0
+tag: 3.0.0
+source: cloudposse/terraform-aws-eks-node-group
+registry: https://registry.terraform.io/modules/cloudposse/eks-node-group/aws/3.0.0
